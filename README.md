@@ -43,8 +43,8 @@ and evals.
 
 **Hackathons:** 5th of 194 in Theory Ventures' AI hackathon, and the next day
 a top-5 finalist at the 1Password × xAI AI Agent Hackathon with
-[Santa's War Room](https://github.com/technoir7/agent-org-pentest), an attacker
-agent that tests a 26-agent company before and after its fixes. Both solo.
+[an attacker agent](https://github.com/technoir7/agent-org-pentest) that tests a
+26-agent company before and after its fixes. Both solo.
 
 **Background:** UC Berkeley. TypeScript, Python, Postgres.
 
