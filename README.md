@@ -4,16 +4,7 @@ I build AI systems that can be trusted with real work: models draft, fixed
 rules decide, people approve anything consequential, and everything leaves an
 audit trail.
 
-**Latest:** two AI hackathons in San Francisco on consecutive days, solo both
-times. I placed **5th of 194** in Theory Ventures' AI hackathon, where each
-competitor ran a simulated business's decisions against live data with their
-own AI agents. The next day I was a **top-5 finalist at the 1Password × xAI
-AI Agent Hackathon** with [Santa's War Room](https://github.com/technoir7/agent-org-pentest),
-built in an afternoon: an attacker agent tricks a 26-agent Grok company out of
-$1,694.80, then keys move into 1Password and the rules into code, and the same
-attacks get $0. The agents still get fooled; it no longer costs anything.
-
-**Before that:** the [Probabilistic Ontology Engine](https://github.com/technoir7/probabilistic_ontology_engine),
+**Latest:** the [Probabilistic Ontology Engine](https://github.com/technoir7/probabilistic_ontology_engine),
 a working argument about how beliefs should be held and given up, written as
 software. It forms rival explanations from public data, keeps each one until
 the evidence refutes it, and [runs live](https://epistemic-monitor-production.up.railway.app)
@@ -49,6 +40,11 @@ all 200 exactly.
 launch, with security audits, payments, CI gates and a suite of about 8k tests.
 Also built a governed multi-agent system with approval gates, a kill switch
 and evals.
+
+**Hackathons:** 5th of 194 in Theory Ventures' AI hackathon, and the next day
+a top-5 finalist at the 1Password × xAI AI Agent Hackathon with
+[Santa's War Room](https://github.com/technoir7/agent-org-pentest), an attacker
+agent that tests a 26-agent company before and after its fixes. Both solo.
 
 **Background:** UC Berkeley. TypeScript, Python, Postgres.
 
