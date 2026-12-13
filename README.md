@@ -4,14 +4,14 @@ I build AI systems that can be trusted with real work: models draft, fixed
 rules decide, people approve anything consequential, and everything leaves an
 audit trail.
 
-**Latest:** two hackathons on consecutive days, solo both times. I placed
-**5th of 194** at Theory Ventures' Great Business Bake Off, running a simulated
-bakery's decisions against live data with my own AI against everyone else's.
-The next day I was a **top-5 finalist at Santa's Agenthon** (1Password) with
-[Santa's War Room](https://github.com/technoir7/agent-org-pentest), built in an
-afternoon: an attacker agent tricks a 26-agent Grok company out of $1,694.80,
-then keys move into 1Password and the rules into code, and the same attacks
-get $0. The elves still get fooled; it no longer costs anything.
+**Latest:** two AI hackathons in San Francisco on consecutive days, solo both
+times. I placed **5th of 194** in Theory Ventures' AI hackathon, where each
+competitor ran a simulated business's decisions against live data with their
+own AI agents. The next day I was a **top-5 finalist at the 1Password × xAI
+AI Agent Hackathon** with [Santa's War Room](https://github.com/technoir7/agent-org-pentest),
+built in an afternoon: an attacker agent tricks a 26-agent Grok company out of
+$1,694.80, then keys move into 1Password and the rules into code, and the same
+attacks get $0. The agents still get fooled; it no longer costs anything.
 
 **Before that:** the [Probabilistic Ontology Engine](https://github.com/technoir7/probabilistic_ontology_engine),
 a working argument about how beliefs should be held and given up, written as
