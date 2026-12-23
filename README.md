@@ -44,7 +44,9 @@ and evals.
 **Hackathons:** 5th of 194 in Theory Ventures' AI hackathon, and the next day
 a top-5 finalist at the 1Password × xAI AI Agent Hackathon with
 [an attacker agent](https://github.com/technoir7/agent-org-pentest) that tests a
-26-agent company before and after its fixes. Both solo.
+26-agent company before and after its fixes. Both solo. Before that, 2nd place
+with a team at the Hacker House Hackolympics (June 2025), a hackathon that mixed
+building with live challenges.
 
 **Background:** UC Berkeley. TypeScript, Python, Postgres.
 
